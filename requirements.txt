@@ -1,0 +1,7 @@
+astrop
+gwcs
+asdf
+roman-datamodels
+jupyter
+matplotlib
+numpy
