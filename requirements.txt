@@ -5,3 +5,4 @@ roman-datamodels
 jupyter
 matplotlib
 numpy
+photutils
